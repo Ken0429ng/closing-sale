@@ -4,45 +4,55 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>文具精品批發 結業清貨 | 1月4日起 觀塘門市發售</title>
+<meta name="description" content="文具精品批發公司結業清貨,1月4日起於觀塘門市發售,星期一至五上午10時至下午5時。">
 <style>
 :root{--red:#c8102e;--dark:#1c1c1c;--gold:#d4a017;--bg:#faf7f2}
 *{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
 body{font-family:"Microsoft JhengHei","PingFang TC",sans-serif;color:var(--dark);background:var(--bg);line-height:1.7}
-header{background:var(--dark);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header{background:var(--dark);color:#fff;padding:14px 20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;position:sticky;top:0;z-index:50}
 header .logo{font-size:1.2rem;font-weight:bold;letter-spacing:2px}
 header .logo span{color:var(--gold)}
 header nav a{color:#fff;text-decoration:none;margin-left:18px;font-size:.95rem}
 .hero{background:linear-gradient(135deg,var(--red),#7a0a1c);color:#fff;text-align:center;padding:70px 20px}
-.hero small{letter-spacing:4px;color:var(--gold);font-size:1rem}
+.hero small{letter-spacing:4px;color:var(--gold)}
 .hero h1{font-size:clamp(2.2rem,7vw,4.2rem);margin:10px 0}
 .hero p{font-size:1.2rem}
 .date{display:inline-block;margin-top:24px;background:#fff;color:var(--red);padding:12px 30px;border-radius:50px;font-weight:bold;font-size:1.3rem}
-section{max-width:1100px;margin:auto;padding:55px 20px}
+section{max-width:1200px;margin:auto;padding:55px 20px}
 h2{text-align:center;font-size:1.8rem;margin-bottom:8px}
 h2::after{content:"";display:block;width:60px;height:3px;background:var(--red);margin:10px auto 30px}
-.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
-.card{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.1)}
-.card img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#ddd}
-.card div{padding:18px}
-.card h3{margin-bottom:6px}
-.card p{font-size:.95rem;color:#555}
-.tag{display:inline-block;background:var(--red);color:#fff;font-size:.8rem;padding:2px 10px;border-radius:4px;margin-bottom:8px}
+.tabs{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
+.tabs button{border:2px solid var(--red);background:#fff;color:var(--red);padding:10px 22px;border-radius:50px;font-size:1rem;font-weight:bold;cursor:pointer;font-family:inherit}
+.tabs button.on{background:var(--red);color:#fff}
+.desc{text-align:center;color:#555;margin-bottom:22px;min-height:1.7em}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.grid figure{background:#fff;border-radius:8px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.1);cursor:zoom-in;aspect-ratio:1/1}
+.grid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+.grid figure:hover img{transform:scale(1.06)}
+.more{display:block;margin:26px auto 0;background:var(--dark);color:#fff;border:0;padding:12px 36px;border-radius:50px;font-size:1rem;cursor:pointer;font-family:inherit}
 .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;text-align:center}
 .why div{background:#fff;padding:24px;border-radius:10px;border-top:4px solid var(--gold)}
 .why b{display:block;font-size:1.1rem;margin-bottom:6px}
+.notice{background:#fff3cd;padding:16px 20px;text-align:center;font-size:.95rem}
 .info{background:var(--dark);color:#fff;max-width:none}
 .info .wrap{max-width:1100px;margin:auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px}
 .info h3{color:var(--gold);margin-bottom:8px}
 .map{width:100%;height:280px;border:0;border-radius:10px}
-.notice{background:#fff3cd;padding:16px 20px;text-align:center;font-size:.95rem}
 footer{text-align:center;padding:24px;font-size:.85rem;color:#777}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:100}
+#lb.show{display:flex}
+#lb img{max-width:92vw;max-height:86vh;border-radius:6px}
+#lb button{position:absolute;background:none;border:0;color:#fff;font-size:2.6rem;cursor:pointer;padding:12px}
+#lb .x{top:6px;right:12px}#lb .p{left:6px;top:50%}#lb .n{right:6px;top:50%}
+#lb span{position:absolute;bottom:14px;color:#ccc;font-size:.9rem}
 </style>
 </head>
 <body>
 
 <header>
   <div class="logo">○○○ <span>文具精品</span>批發</div>
-  <nav><a href="#cats">清貨分類</a><a href="#why">購買須知</a><a href="#visit">門市資料</a></nav>
+  <nav><a href="#gallery">清貨圖集</a><a href="#why">購買須知</a><a href="#visit">門市資料</a></nav>
 </header>
 
 <div class="hero">
@@ -52,22 +62,12 @@ footer{text-align:center;padding:24px;font-size:.85rem;color:#777}
   <div class="date">1月4日(星期一)起 · 門市發售</div>
 </div>
 
-<section id="cats">
-  <h2>三大清貨分類</h2>
-  <div class="cats">
-    <div class="card">
-      <img src="images/cat1.jpg" alt="書寫文具" onerror="this.src='https://placehold.co/800x600?text=Category+1'">
-      <div><span class="tag">低至 ○ 折</span><h3>書寫文具</h3><p>原子筆、鋼筆、螢光筆、筆芯及書寫套裝。</p></div>
-    </div>
-    <div class="card">
-      <img src="images/cat2.jpg" alt="紙品及筆記本" onerror="this.src='https://placehold.co/800x600?text=Category+2'">
-      <div><span class="tag">低至 ○ 折</span><h3>紙品及筆記本</h3><p>精品筆記簿、手帳、便條紙、信紙及卡片。</p></div>
-    </div>
-    <div class="card">
-      <img src="images/cat3.jpg" alt="精品及辦公用品" onerror="this.src='https://placehold.co/800x600?text=Category+3'">
-      <div><span class="tag">低至 ○ 折</span><h3>精品及辦公用品</h3><p>桌面精品、文件夾、收納用品及禮品套裝。</p></div>
-    </div>
-  </div>
+<section id="gallery">
+  <h2>清貨圖集</h2>
+  <div class="tabs" id="tabs"></div>
+  <p class="desc" id="desc"></p>
+  <div class="grid" id="grid"></div>
+  <button class="more" id="more">載入更多</button>
 </section>
 
 <section id="why">
@@ -102,5 +102,68 @@ footer{text-align:center;padding:24px;font-size:.85rem;color:#777}
 </section>
 
 <footer>© ○○○ 文具精品批發有限公司 版權所有</footer>
+
+<div id="lb">
+  <button class="x" aria-label="關閉">×</button>
+  <button class="p" aria-label="上一張">‹</button>
+  <img alt="">
+  <button class="n" aria-label="下一張">›</button>
+  <span></span>
+</div>
+
+<script>
+const CATS=[
+  {dir:"cat1",name:"書寫文具",count:90,ext:"jpg",desc:"原子筆、鋼筆、螢光筆、筆芯及書寫套裝"},
+  {dir:"cat2",name:"紙品及筆記本",count:90,ext:"jpg",desc:"精品筆記簿、手帳、便條紙、信紙及卡片"},
+  {dir:"cat3",name:"精品及辦公用品",count:90,ext:"jpg",desc:"桌面精品、文件夾、收納用品及禮品套裝"}
+];
+const PAGE=30;
+let cur=0,shown=0,list=[],idx=0;
+const $=s=>document.querySelector(s);
+const grid=$("#grid"),more=$("#more"),lb=$("#lb"),lbImg=lb.querySelector("img"),lbTxt=lb.querySelector("span");
+
+CATS.forEach((c,i)=>{
+  const b=document.createElement("button");
+  b.textContent=c.name+"("+c.count+")";
+  b.onclick=()=>select(i);
+  $("#tabs").appendChild(b);
+});
+
+function select(i){
+  cur=i;shown=0;grid.innerHTML="";
+  const c=CATS[i];
+  list=Array.from({length:c.count},(_,k)=>`images/${c.dir}/${k+1}.${c.ext}`);
+  document.querySelectorAll(".tabs button").forEach((b,k)=>b.classList.toggle("on",k===i));
+  $("#desc").textContent=c.desc;
+  load();
+}
+function load(){
+  const end=Math.min(shown+PAGE,list.length);
+  for(let k=shown;k<end;k++){
+    const f=document.createElement("figure"),im=new Image();
+    im.src=list[k];im.loading="lazy";im.alt=CATS[cur].name+" "+(k+1);
+    im.onerror=()=>f.remove();
+    f.onclick=()=>open(k);
+    f.appendChild(im);grid.appendChild(f);
+  }
+  shown=end;
+  more.style.display=shown>=list.length?"none":"block";
+}
+more.onclick=load;
+
+function open(k){idx=k;lbImg.src=list[k];lbTxt.textContent=(k+1)+" / "+list.length;lb.classList.add("show")}
+function step(d){open((idx+d+list.length)%list.length)}
+lb.querySelector(".x").onclick=()=>lb.classList.remove("show");
+lb.querySelector(".p").onclick=e=>{e.stopPropagation();step(-1)};
+lb.querySelector(".n").onclick=e=>{e.stopPropagation();step(1)};
+lb.onclick=e=>{if(e.target===lb)lb.classList.remove("show")};
+document.addEventListener("keydown",e=>{
+  if(!lb.classList.contains("show"))return;
+  if(e.key==="Escape")lb.classList.remove("show");
+  if(e.key==="ArrowLeft")step(-1);
+  if(e.key==="ArrowRight")step(1);
+});
+select(0);
+</script>
 </body>
 </html>
